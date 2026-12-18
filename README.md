@@ -2,11 +2,15 @@
 
 An ultra-sensitive electromagnetic field detector built on an Arduino Uno, with an I2C LCD readout and LED and buzzer alerts.
 
-![The detector reading a live wall socket](docs/build-1.jpg)
+![The finished detector](docs/build-1.jpg)
 
 ## What it does
 
 A coiled copper antenna picks up the electromagnetic field around it. The Arduino reads the level and shows it on a 16x2 LCD, and an LED and a passive buzzer alert when the field crosses the threshold. It is sensitive enough to detect the field around a live wall socket.
+
+## Simulation
+
+Wokwi: https://wokwi.com/projects/481585289095333889
 
 ## What is inside
 
@@ -28,10 +32,6 @@ A coiled copper antenna picks up the electromagnetic field around it. The Arduin
 1. Install the **LiquidCrystal I2C** library in the Arduino IDE (Tools → Manage Libraries, then search for "LiquidCrystal I2C"). The sketch uses `#include <LiquidCrystal_I2C.h>`.
 2. Open `arduino-emf-detector.ino`, select **Arduino Uno** as the board, and upload.
 3. Wire it as in the diagram above: LCD on SDA (A4) and SCL (A5) at I2C address 0x27, antenna to A0, LED on pin 10, buzzer on pin 9.
-
-## Simulation
-
-Wokwi: https://wokwi.com/projects/481585289095333889
 
 ## Demo
 
