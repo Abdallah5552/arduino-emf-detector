@@ -44,4 +44,4 @@ Wokwi: https://wokwi.com/projects/481585289095333889
 ## Photos
 
 ![Build](docs/build-1.jpg)
-![Inside](docs/build-2.jpg)
+![Early prototype on an Arduino Nano](docs/build-2.jpg)
