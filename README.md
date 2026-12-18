@@ -12,6 +12,10 @@ A coiled copper antenna picks up the electromagnetic field around it. The Arduin
 
 Wokwi: https://wokwi.com/projects/481585289095333889
 
+## Simulation files
+
+`wokwi/diagram.json` is the simulation's parts and wiring, and `wokwi/libraries.txt` is its library list. The sketch is `arduino-emf-detector.ino` at the top of this repository.
+
 ## What is inside
 
 - Arduino Uno R3
